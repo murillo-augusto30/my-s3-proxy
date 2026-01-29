@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C29BEFDD-D4CC-473D-BA6D-E802EA8A39A8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.Api", "1.Api", "{567BE178-DF80-4E67-9AE5-C7D4ADD83627}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MA.MyS3Proxy.Api", "src\1.Api\MA.MyS3Proxy.Api\MA.MyS3Proxy.Api.csproj", "{6A289B53-C7BB-4AA0-9331-7E8B8D07182B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A289B53-C7BB-4AA0-9331-7E8B8D07182B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A289B53-C7BB-4AA0-9331-7E8B8D07182B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A289B53-C7BB-4AA0-9331-7E8B8D07182B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A289B53-C7BB-4AA0-9331-7E8B8D07182B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{567BE178-DF80-4E67-9AE5-C7D4ADD83627} = {C29BEFDD-D4CC-473D-BA6D-E802EA8A39A8}
+		{6A289B53-C7BB-4AA0-9331-7E8B8D07182B} = {567BE178-DF80-4E67-9AE5-C7D4ADD83627}
+	EndGlobalSection
+EndGlobal
