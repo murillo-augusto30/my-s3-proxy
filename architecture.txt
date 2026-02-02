@@ -1,0 +1,28 @@
+MyS3ProxySolution/
+│
+├── src/
+│   ├── MyS3Proxy.Api/                # Projeto Web API (camada de apresentação)
+│   │   ├── Controllers/              # Endpoints HTTP (ex.: FileController)
+│   │   ├── Program.cs                # Configuração inicial
+│   │   └── Startup.cs (se aplicável) # Configuração de DI, middlewares
+│   │
+│   ├── MyS3Proxy.Application/        # Camada de aplicação (serviços/facades)
+│   │   ├── Interfaces/               # Contratos de serviços (ex.: IFileService)
+│   │   ├── Services/                 # Implementações (ex.: FileService)
+│   │   └── DTOs/                     # Objetos de transferência (ex.: FileDto)
+│   │
+│   ├── MyS3Proxy.Domain/             # Camada de domínio (contratos e regras)
+│   │   ├── Entities/                 # Entidades simples (se necessário)
+│   │   └── Interfaces/               # Contratos de repositórios (ex.: IFileRepository)
+│   │
+│   ├── MyS3Proxy.Infrastructure/     # Camada de infraestrutura (AWS SDK, persistência)
+│   │   ├── Repositories/             # Implementação concreta (ex.: S3FileRepository)
+│   │   └── Config/                   # Configurações de acesso ao S3
+│
+├── tests/
+│   ├── MyS3Proxy.Tests/              # Testes unitários e de integração
+│   │   ├── ApplicationTests/         # Testes de serviços
+│   │   ├── InfrastructureTests/      # Testes de repositórios (mock do S3)
+│   │   └── ApiTests/                 # Testes de controllers
+│
+└── MyS3Proxy.sln                     # Solution principal
